@@ -1,55 +1,57 @@
 In here you will find a list of assignments you will have to complete throughout the semester. If there are any questions, please email me at anl365@nyu.edu
 ***
 # Week 1
-* Assigned on:
-* Due by:
-* Description:
+* **Assigned On**: 01/31
+* **Due By**:  02/07
+* **Description**: Set up a GitHub Repo and a personal website* and add the links to the class GitHub wiki (Link here: https://github.com/alexlo94/DM-UY-1133-Creative-Coding/wiki/Student-Documentation-Links). Pick a piece of art in the Geometric Abstraction collection from Google Arts & Culture (Link here: https://artsandculture.google.com/entity/%2Fm%2F05bw0l). Recreate it using Processing and add it to your GitHub repo.
 # Week 2
-* Assigned on:
-* Due by:
-* Description:
+* **Assigned On**: 02/07
+* **Due By**: 02/14
+* **Description**: Pick and solve 2 of the Solving Sol prompts using Processing (They can be found here: http://solvingsol.com/). Add them to your Github Repo. A significant portion of your grade in this assignment will be based on your efforts to not hardcode things. That is, you will be judged based on your use of variables and arithmetic where it applies.
 # Week 3
-* Assigned on:
-* Due by:
-* Description:
+* **Assigned on**: 02/14
+* **Due By**: 02/21
+* **Description**: Create a Processing sketch that showcases object motion within the bounds of the canvas and somehow incorporates user input. Add this to your GitHub repo as well.
 # Week 4
-* Assigned on:
-* Due by:
-* Description:
+* **Assigned On**: 02/21
+* **Due By**: 02/28
+* **Description**: Iterate on last week’s motion sketch and tweak it to include at least one For loop, one While loop, and one array. Push the changes to the existing week 3 sketch
 # Week 5
-* Assigned on:
-* Due by:
-* Description:
+* **Assigned On**: 02/28
+* **Due By**: 03/07
+* **Description**: Create a character (animal, person, etc.) and make a function that draws the character. Your character function must have parameters allowing you to draw or animate certain properties. Some example parameters you might want to create are height, width, positionX, positionY. Create a sketch around your character and add it to your GitHub repo.
 # Week 6
-* Assigned on:
-* Due by:
-* Description:
-# Midterm Assignment (Formally weeks 7 & 8)
-* Assigned on:
-* Due by:
-* Description:
+* **Assigned On**: 03/07
+* **Due By**: 03/14
+* **Description**: Create a sketch that successfully showcases your own particle system. Make sure that the particle system somehow reacts to user input. Feel free to use your character from last week in your particle system if you want. Add the sketch to your GitHub repo.
+# Midterm Assignment (Formally week 7 & 8)
+* **Assigned On**: 03/14
+* **Due By**: 03/26 or 03/28
+* **Description**: Will be announced in class.
 # Week 9
-* Assigned on:
-* Due by:
-* Description:
+* **Assigned On**: 03/28
+* **Due By**: 04/04
+* **Description**: Translate your particle system from week 6 into javascript using p5.js. Pick one of your older sketches and translate it as well. Add those as separate entries to your GitHub.
 # Week 10
-* Assigned on:
-* Due by:
-* Description:
+* **Assigned On**: 04/04
+* **Due By**: 04/11
+* **Description**: Create a sketch that successfully showcases a natural/physical phenomenon, possibly with user input. You can use either Processing or p5.js for this assignment. Add this sketch to your GitHub.
 # Week 11
-* Assigned on:
-* Due by:
-* Description:
+* **Assigned On**: 04/11
+* **Due By**: 04/18
+* **Description**: Create two separate data driven sketches. Use Processing to work with a CSV for the first one, and p5.js with an API for the second one. Add both sketches to your GitHub, along with links to files and API’s that you used.
 # Week 12
-* Assigned on:
-* Due by:
-* Description:
+* **Assigned On**: 04/18
+* **Due By**: 04/25
+* **Description**: Pick a multimedia category (image, sound, or video) and create a sketch that uses it. For extra credit, pick another category and create a second sketch, or incorporate a second category in your first sketch. You can use either Processing, or p5.js (or any combination thereof) for this assignment. Add all sketches you create to your GitHub.
 # Week 13
-* Assigned on:
-* Due by:
-* Description:
+* **Assigned On**: 04/25
+* **Due By**: 05/02
+* **Description**: Will be announced when a topic is chosen.
 # Final Assignment
-* Assigned on:
-* Due by:
-* Description:
-
+* **Assigned On**: 04/11
+* **Due By**: 05/07 or 05/09
+* **Description**: You will be working on a significantly more involved sketch over a period of about 4 week (end of Week 11 to the end of the class). The project must cover a significant amount of material from the course. All of the basics from before the midterm must be covered (i.e. your project must involve OOP in some way), and at least one special topic (i.e. Data visualization or Physics). Simply submitting this sketch by its due date will not suffice. You are to provide the following deliverables:
+A written proposal (100-200 words) for your final project that will detail what programming language you will use, what topics you will cover, and a brief conceptual rundown of how you will accomplish your goals. [DUE BY 04/16]
+A quick progress update presentation where you will show off any work you’ve done on your final so far and take feedback for what to add/change. This will also be the time to let us know what is missing, what you’re planning on adding, or any problems you’re having that you’d like your classmates help with. This presentation will happen on WEEK 13 and you will pick one of the two days EITHER 04/23, OR 04/25.
+The final sketch itself which you will present on the final week of classes, again picking a day between 05/07 and 05/09.
