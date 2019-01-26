@@ -53,3 +53,18 @@
    * A written proposal (100-200 words) for your final project that will detail what programming language you will use, what topics you will cover, and a brief conceptual rundown of how you will accomplish your goals. [DUE BY 04/16]
    * A quick progress update presentation where you will show off any work you’ve done on your final so far and take feedback for what to add/change. This will also be the time to let us know what is missing, what you’re planning on adding, or any problems you’re having that you’d like your classmates help with. This presentation will happen on WEEK 13 and you will pick one of the two days EITHER 04/23, OR 04/25.
    * The final sketch itself which you will present on the final week of classes, again picking a day between 05/07 and 05/09. 
+
+***
+
+# Homework Grading Breakdown
+Homework grades will be calculated as follows:
+* 50% Creativity (i.e. does the work display original, creative thought, or at least clear influence from a creative source).
+* 50% Programming
+  * 20% Does it compile and run? (i.e. can I press play and see something).
+  * 20% Does it clearly follow the directions listed in the assignment description? (i.e. does the sketch contain a for-loop and a while-loop?)
+  * 10% Is the code easy to read and well-commented?
+# Homework Turn-in Late Policy
+* If an assignment is turned in late then each calendar day will result in a 10% penalty **multiplicatively** (i.e. if an assignment was originally due on 04/25 and you turn it in on 04/27, and it scored 92/100, then the final grade will be 0.8 * 92 = 73.6).
+
+***
+As always, if you have any questions about any assignments or any policies, please don't hesitate to email me at anl365@nyu.edu
