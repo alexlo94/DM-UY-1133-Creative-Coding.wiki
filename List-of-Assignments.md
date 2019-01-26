@@ -1,5 +1,3 @@
-In here you will find a list of assignments you will have to complete throughout the semester. If there are any questions, please email me at anl365@nyu.edu
-***
 # Week 1
 * **Assigned On**: 01/31
 * **Due By**:  02/07
@@ -52,6 +50,6 @@ In here you will find a list of assignments you will have to complete throughout
 * **Assigned On**: 04/11
 * **Due By**: 05/07 or 05/09
 * **Description**: You will be working on a significantly more involved sketch over a period of about 4 week (end of Week 11 to the end of the class). The project must cover a significant amount of material from the course. All of the basics from before the midterm must be covered (i.e. your project must involve OOP in some way), and at least one special topic (i.e. Data visualization or Physics). Simply submitting this sketch by its due date will not suffice. You are to provide the following deliverables:
-A written proposal (100-200 words) for your final project that will detail what programming language you will use, what topics you will cover, and a brief conceptual rundown of how you will accomplish your goals. [DUE BY 04/16]
-A quick progress update presentation where you will show off any work you’ve done on your final so far and take feedback for what to add/change. This will also be the time to let us know what is missing, what you’re planning on adding, or any problems you’re having that you’d like your classmates help with. This presentation will happen on WEEK 13 and you will pick one of the two days EITHER 04/23, OR 04/25.
-The final sketch itself which you will present on the final week of classes, again picking a day between 05/07 and 05/09.
+   * A written proposal (100-200 words) for your final project that will detail what programming language you will use, what topics you will cover, and a brief conceptual rundown of how you will accomplish your goals. [DUE BY 04/16]
+   * A quick progress update presentation where you will show off any work you’ve done on your final so far and take feedback for what to add/change. This will also be the time to let us know what is missing, what you’re planning on adding, or any problems you’re having that you’d like your classmates help with. This presentation will happen on WEEK 13 and you will pick one of the two days EITHER 04/23, OR 04/25.
+   * The final sketch itself which you will present on the final week of classes, again picking a day between 05/07 and 05/09. 
