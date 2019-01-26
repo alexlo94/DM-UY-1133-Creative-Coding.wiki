@@ -1,0 +1,1 @@
+Here you will find a list of helpful links and guides that might prove useful throughout the course. Keep in mind this list will be updated semi-frequently throughout the semester.
