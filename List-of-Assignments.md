@@ -1,0 +1,1 @@
+In here you will find a list of assignments you will have to complete throughout the semester. If there are any questions, please email me at anl365@nyu.edu
