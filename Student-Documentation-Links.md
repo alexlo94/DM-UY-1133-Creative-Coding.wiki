@@ -3,3 +3,5 @@ This page is a place to keep track of your documentation for this class. Student
 * Alexandros Lotsos, https://github.com/alexlo94/DM-UY-1133-Creative-Coding, https://anlotsos.com
 
 * So Yeon Kim, https://github.com/72Soyeon/SoYeonKim-CCSpring2019A, https://www.tumblr.com/blog/soyeonkim27
+
+* Yewon Cho, https://github.com/yewonleacho/YewonCho_CCSpring2019A, http://i6.cims.nyu.edu/~yc2654/cho_yewon_index.html
