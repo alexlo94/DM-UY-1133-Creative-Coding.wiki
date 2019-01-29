@@ -7,3 +7,5 @@ This page is a place to keep track of your documentation for this class. Student
 * Yewon Cho, https://github.com/yewonleacho/YewonCho_CCSpring2019A, http://i6.cims.nyu.edu/~yc2654/cho_yewon_index.html
 
 * Raeva Sayed, https://github.com/RaevaS/RaevaSayed-CCSpring2019A
+
+* Leire Irizarry, https://github.com/leireii/LeireIrizarry-CCSpring2019A
