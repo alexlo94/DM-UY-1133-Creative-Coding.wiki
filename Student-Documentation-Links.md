@@ -2,4 +2,4 @@ This page is a place to keep track of your documentation for this class. Student
 ***
 * Alexandros Lotsos, https://github.com/alexlo94/DM-UY-1133-Creative-Coding, https://anlotsos.com
 
-*So Yeon Kim, https://github.com/72Soyeon/SoYeonKim-CCSpring2019A, https://www.tumblr.com/blog/soyeonkim27
+* So Yeon Kim, https://github.com/72Soyeon/SoYeonKim-CCSpring2019A, https://www.tumblr.com/blog/soyeonkim27
