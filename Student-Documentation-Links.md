@@ -1,3 +1,5 @@
 This page is a place to keep track of your documentation for this class. Students, if you have not done so already, please create a GitHub repo and a personal website (you can find help for this [here](https://github.com/alexlo94/DM-UY-1133-Creative-Coding/wiki/Additional-Resources)) and add it to the list below. I have added my name to the top as an example of formatting.
 ***
 * Alexandros Lotsos, https://github.com/alexlo94/DM-UY-1133-Creative-Coding, https://anlotsos.com
+
+*So Yeon Kim, https://github.com/72Soyeon/SoYeonKim-CCSpring2019A, https://www.tumblr.com/blog/soyeonkim27
