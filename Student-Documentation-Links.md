@@ -19,3 +19,5 @@ This page is a place to keep track of your documentation for this class. Student
 
 * Oliwia Szumilo https://github.com/liwszu/OliwiaSzumilo-CCSpring2019A
 * Hamza Haider https://github.com/hamzahaider9/HamzaHaider-CCSpring2019A
+
+* Cassandra Liau https://github.com/cassliau/CassandraLiau_CCSpring2019A, https://cassliau.wordpress.com
