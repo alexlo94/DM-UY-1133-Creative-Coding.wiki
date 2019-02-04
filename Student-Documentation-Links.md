@@ -21,3 +21,5 @@ This page is a place to keep track of your documentation for this class. Student
 * Hamza Haider https://github.com/hamzahaider9/HamzaHaider-CCSpring2019A
 
 * Cassandra Liau https://github.com/cassliau/CassandraLiau_CCSpring2019A, https://cassliau.wordpress.com
+
+* Samuel Ko https://github.com/sammyko/SamKo-CCSpring2019A
