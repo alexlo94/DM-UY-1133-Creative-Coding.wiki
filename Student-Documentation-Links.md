@@ -27,3 +27,4 @@ This page is a place to keep track of your documentation for this class. Student
   Blog: https://www.tumblr.com/blog/salty-sakurai-creativecodingf19
 
 * M Rafay Ashfaq https://github.com/mrafaya/MRafayAshfaq-CCspring2019A
+  Blog: https://wp.nyu.edu/rafayccspring2019/
