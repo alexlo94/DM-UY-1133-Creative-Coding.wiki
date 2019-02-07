@@ -4,7 +4,7 @@ This page is a place to keep track of your documentation for this class. Student
 
 * So Yeon Kim, https://github.com/72Soyeon/SoYeonKim-CCSpring2019A, https://www.tumblr.com/blog/soyeonkim27
 
-* Raeva Sayed, https://github.com/RaevaS/RaevaSayed-CCSpring2019A
+* Raeva Sayed, https://github.com/RaevaS/RaevaSayed-CCSpring2019A, https://www.tumblr.com/blog/raevas-cchw-sp19
 
 * Leire Irizarry, https://github.com/leireii/LeireIrizarry-CCSpring2019A, https://wp.nyu.edu/leireirizarrycc/
 
