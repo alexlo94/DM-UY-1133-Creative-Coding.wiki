@@ -28,3 +28,5 @@ This page is a place to keep track of your documentation for this class. Student
 
 * M Rafay Ashfaq https://github.com/mrafaya/MRafayAshfaq-CCspring2019A
   Blog: https://wp.nyu.edu/rafayccspring2019/
+
+* Deborah Alalade, https://github.com/Deborah-A/DeborahAlalade-CCSpring2019A, https://wp.nyu.edu/deb_cc19/
