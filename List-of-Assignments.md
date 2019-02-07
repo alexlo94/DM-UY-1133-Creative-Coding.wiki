@@ -5,15 +5,15 @@
 # Week 2
 * **Assigned On**: 02/07
 * **Due By**: 02/14
-* **Description**: Pick and solve 2 of the Solving Sol prompts using Processing (They can be found here: http://solvingsol.com/). Add them to your Github Repo. A significant portion of your grade in this assignment will be based on your efforts to not hardcode things. That is, you will be judged based on your use of variables and arithmetic where it applies.
+* **Description**: Pick and solve 2 of the Solving Sol prompts using Processing (They can be found here: http://solvingsol.com/). Add them to your Github Repo. A significant portion of your grade in this assignment will be based on your efforts to not hardcode things. That is, you will be judged based on your use of variables and arithmetic where it applies. In addition, create a Processing sketch that showcases object motion within the bounds of the canvas and somehow incorporates user input. Add this to your GitHub repo as well.
 # Week 3
 * **Assigned on**: 02/14
 * **Due By**: 02/21
-* **Description**: Create a Processing sketch that showcases object motion within the bounds of the canvas and somehow incorporates user input. Add this to your GitHub repo as well.
+* **Description**: Either iterate on last week’s motion sketch and tweak it to include at least one method of iteration (for/while loop), and one array, or create a new original sketch that includes the aforementioned. Add either of your choices to your GitHub repo.
 # Week 4
 * **Assigned On**: 02/21
 * **Due By**: 02/28
-* **Description**: Iterate on last week’s motion sketch and tweak it to include at least one For loop, one While loop, and one array. Push the changes to the existing week 3 sketch
+* **Description**: Create a sketch that makes use of trigonometry and transformations to create repetitive, harmonic motion. Try to incorporate what we learned about color theory and randomness as well if you can.
 # Week 5
 * **Assigned On**: 02/28
 * **Due By**: 03/07
