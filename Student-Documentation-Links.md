@@ -25,6 +25,8 @@ This page is a place to keep track of your documentation for this class. Student
 * Cassandra Liau https://github.com/cassliau/CassandraLiau_CCSpring2019A, https://cassliau.wordpress.com
 
 * Samuel Ko https://github.com/sammyko/SamKo-CCSpring2019A
+            https://wp.nyu.edu/samkocc19/
+
 * Kathy Ching https://github.com/SaltySakurai/KathyChing-CCSpring2019A
   Blog: https://www.tumblr.com/blog/salty-sakurai-creativecodingf19
 
