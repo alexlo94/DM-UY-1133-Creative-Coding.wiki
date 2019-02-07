@@ -10,7 +10,7 @@ This page is a place to keep track of your documentation for this class. Student
 
 * George Sotiropoulos, https://github.com/geosot99/GeorgeSotiropoulos-CCSpring2019A, https://wp.nyu.edu/gsot_cc19/
 
-* Denis Ciocan, https://github.com/DenisCi/DenisCiocan-CCspring2019A
+* Denis Ciocan, https://github.com/DenisCi/DenisCiocan-CCspring2019A, https://www.tumblr.com/blog/dc-cc-2019
 
 * Mindy Ruan, https://github.com/mr4739/MindyRuan-CCSpring2019A
 
