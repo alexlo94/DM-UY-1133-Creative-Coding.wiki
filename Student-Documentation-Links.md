@@ -38,3 +38,6 @@ This page is a place to keep track of your documentation for this class. Student
 
 * Abril Liranzo https://github.com/abriln/AbrilLiranzo-CCSpring2019A
  Blog:https://wp.nyu.edu/ccabrilliranzo/
+
+* Anthony Innamorato https://github.com/anthony-innamorato/Anthony-Innamorato---CC-Spring-2019A
+ Website: https://www.instagram.com/ai974_creative_coding_spring19/
