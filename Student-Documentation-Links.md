@@ -41,3 +41,6 @@ This page is a place to keep track of your documentation for this class. Student
 
 * Anthony Innamorato https://github.com/anthony-innamorato/Anthony-Innamorato---CC-Spring-2019A
  Website: https://www.instagram.com/ai974_creative_coding_spring19/
+
+* Rebecca Chang https://github.com/rebeccachang/RebeccaChang-CCSpring2019A
+https://rc-cc.blogspot.com/
