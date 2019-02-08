@@ -12,7 +12,7 @@ This page is a place to keep track of your documentation for this class. Student
 
 * Denis Ciocan, https://github.com/DenisCi/DenisCiocan-CCspring2019A, https://www.tumblr.com/blog/dc-cc-2019
 
-* Mindy Ruan, https://github.com/mr4739/MindyRuan-CCSpring2019A
+* Mindy Ruan, https://github.com/mr4739/MindyRuan-CCSpring2019A, https://wp.nyu.edu/mrcc19/
 
 * Xinyue Zhang, https://github.com/chiyu42/Xinyue_Zhang_CCSpring2019A
 
