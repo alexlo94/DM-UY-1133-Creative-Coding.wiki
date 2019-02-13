@@ -4,7 +4,7 @@
 * **Description**: Set up a GitHub Repo and a personal website* and add the links to the class GitHub wiki (Link here: https://github.com/alexlo94/DM-UY-1133-Creative-Coding/wiki/Student-Documentation-Links). Pick a piece of art in the Geometric Abstraction collection from Google Arts & Culture (Link here: https://artsandculture.google.com/entity/%2Fm%2F05bw0l). Recreate it using Processing and add it to your GitHub repo.
 # Week 2
 * **Assigned On**: 02/07
-* **Due By**: 02/14
+* **Due By**: 02/18
 * **Description**: Pick and solve 2 of the Solving Sol prompts using Processing (They can be found here: http://solvingsol.com/). Add them to your Github Repo. A significant portion of your grade in this assignment will be based on your efforts to not hardcode things. That is, you will be judged based on your use of variables and arithmetic where it applies. In addition, create a Processing sketch that showcases object motion within the bounds of the canvas and somehow incorporates user input. Add this to your GitHub repo as well.
 # Week 3
 * **Assigned on**: 02/14
