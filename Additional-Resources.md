@@ -10,7 +10,7 @@ Here you will find a list of helpful links and guides that might prove useful th
 * The creative coding subreddit: https://www.reddit.com/r/creativecoding/
 # Inspiration
 * You can find a whole slew of cool stuff that's been done with processing/p5.js and other stuff at OpenProcessing: https://www.openprocessing.org/ make an account and just browse the cool stuff!
-#Color Theory & Tools
+# Color Theory & Tools
 ## (Big thanks to Kevin Siwoff for the material in this section)
 * The amazingly useful adobe color wheel: https://color.adobe.com/create/color-wheel/
 * The Elements of Color by Johannes Itten: http://monoskop.org/images/4/46/Itten_Johannes_The_Elements_of_Color.pdf
