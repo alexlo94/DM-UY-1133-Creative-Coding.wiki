@@ -11,7 +11,7 @@ Here you will find a list of helpful links and guides that might prove useful th
 # Inspiration
 * You can find a whole slew of cool stuff that's been done with processing/p5.js and other stuff at OpenProcessing: https://www.openprocessing.org/ make an account and just browse the cool stuff!
 # Color Theory & Tools
-_(Big thanks to Kevin Siwoff for the material in this section)_
+_(Big thanks to [Kevin Siwoff](http://kevinsiwoff.com/) for the material in this section)_
 * The amazingly useful adobe color wheel: https://color.adobe.com/create/color-wheel/
 * The Elements of Color by Johannes Itten: http://monoskop.org/images/4/46/Itten_Johannes_The_Elements_of_Color.pdf
 * Color by Rune Madsen: http://printingcode.runemadsen.com/lecture-color/
