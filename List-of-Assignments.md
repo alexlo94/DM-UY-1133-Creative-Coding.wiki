@@ -13,7 +13,7 @@
 # Week 4
 * **Assigned On**: 02/21
 * **Due By**: 02/28
-* **Description**: Create a sketch that makes use of trigonometry and transformations to create repetitive, harmonic motion. Try to incorporate what we learned about color theory and randomness as well if you can.
+* **Description**: Create a sketch that makes use of transformations to create repetitive, harmonic motion. Try to incorporate what we learned about color theory.
 # Week 5
 * **Assigned On**: 02/28
 * **Due By**: 03/07
