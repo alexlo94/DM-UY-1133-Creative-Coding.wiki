@@ -29,10 +29,9 @@
     * A simple game.
     * An animation/A series of animations.
     * A physical simulation or a math applet.
-You are generally free to come up with any sketch you want as long as:
+* You are generally free to come up with any sketch you want as long as:
     * It gives you an opportunity to use OOP concepts.
     * It's at least more involved than the typical homework assignments in class.
-
 * This sketch is to be presented the week after spring break *in class*, either on 03/26 or 03/28. You will be able to sign up for a presentation time slot here(pending). Your presentation should take about 10-12 minutes and include the following in some form:
     * Concept: What your sketch does and how it's supposed to function.
     * Background: Motivation, research, inspiration etc.
