@@ -8,7 +8,7 @@ This page is a place to keep track of your documentation for this class. Student
 
 * Leire Irizarry, https://github.com/leireii/LeireIrizarry-CCSpring2019A, https://wp.nyu.edu/leireirizarrycc/
 
-* George Sotiropoulos, https://github.com/geosot99/GeorgeSotiropoulos-CCSpring2019A, https://wp.nyu.edu/gsot_cc19/
+* George Sotiropoulos, https://github.com/gsot-xyz/GeorgeSotiropoulos-CCSpring2019A, https://wp.nyu.edu/gsot_cc19/
 
 * Denis Ciocan, https://github.com/DenisCi/DenisCiocan-CCspring2019A, https://www.tumblr.com/blog/dc-cc-2019
 
