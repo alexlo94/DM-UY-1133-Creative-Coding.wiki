@@ -55,7 +55,7 @@
 # Week 12
 * **Assigned On**: 04/18
 * **Due By**: 04/25
-* **Description**: Create two separate data-driven sketches. Use Processing to work with a CSV for the first one, and p5.js with an API for the second one. Add both sketches to your GitHub, along with links to files and API’s that you used.
+* **Description**: Create two separate data-driven sketches. Use Processing to work with a data file locally for the first one, and p5.js to work with an API for the second one. Add both sketches to your GitHub, along with links to files and API’s that you used.
 # Week 13
 * **Assigned On**: 04/25
 * **Due By**: 05/02
