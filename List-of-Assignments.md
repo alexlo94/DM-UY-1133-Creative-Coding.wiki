@@ -62,14 +62,14 @@
 * **Description**: Pick a multimedia category (image, sound, or video) and create a sketch that uses it. For extra credit, pick another category and create a second sketch, or incorporate a second category in your first sketch. You can use either Processing, or p5.js (or any combination thereof) for this assignment. Add all sketches you create to your GitHub.
 # Final Assignment
 * **Assigned On**: 04/11
-* **Due By**: 05/09
+* **Due By**: 05/12
 * **Description**: For your final project you will be working on a significantly more involved sketch over a period of about 4 weeks (end of Week 11 to the end of the class). The project should cover a significant amount of material from the course. What your project covers is up to you but your project should cover _at least_ the following:
     * All of the basics from before the midterm. That is, your project should involve OOP in some way, unless you can make a very good case about why you wouldn't use it.
     * At least one special topic covered after the midterm, or equivalent. The topics that are covered in class are Physics, Data visualization, and Multimedia, but that is definitely **not** meant to be an exhaustive list. Processing and p5.js have been used for a variety of applications and you're encouraged to explore these when considering your final. If you're interested in a specific discipline outside of this class (game design, motion/3D graphics, graphic design, audio, VFX, digital fabrication etc.) please to try to align your final with that discipline and understand how programming can be an asset to you in that field.
 * Simply submitting this sketch by its due date will not suffice. You are to provide the following deliverables:
    * A written proposal (100-200 words) for your final project that will detail what programming language you will use, what topics you will cover, and a brief conceptual rundown of how you will accomplish your goals. **DUE BY 04/21**
    * A quick progress update presentation where you will show off any work you’ve done on your final so far and take feedback for what to add/change. This will also be the time to let us know what is missing, what you’re planning on adding, or any problems you’re having that you’d like your classmates to help with. This presentation will happen on WEEK 14 and you will pick one of the two days **EITHER 04/30, OR 05/02**.
-   * The final sketch itself which you will present on the final week of classes, again picking a day **between 05/07 and 05/09**.
+   * The final sketch itself which you will present it on the final week of classes, again picking a day **between 05/07 and 05/09**. During this presentation you will receive feedback and critique that you are expected to act upon **until the final due date of the code which is on 05/12**.
 
 ***
 
